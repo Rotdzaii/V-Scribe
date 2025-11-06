@@ -1,0 +1,59 @@
+/* Căn giữa toàn bộ trang */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo section */
+.logo-section {
+  margin-bottom: 30px;
+}
+
+.logo-section h2 {
+  font-size: 20px;
+  color: #333;
+}
+
+#logoPreview {
+  margin-top: 10px;
+}
+
+#logoImage {
+  max-width: 180px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Upload section */
+.upload-section h2 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
